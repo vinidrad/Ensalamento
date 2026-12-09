@@ -1,0 +1,24 @@
+# Editores (Visual Studio e VS Code)
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Compilação .NET / ASP.NET Core
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+# Banco de dados local e Segredos (Cookies/Conexões)
+appsettings.Development.json
+secrets.json
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Front-end e Sistema
+node_modules/
+.DS_Store
+Thumbs.db
