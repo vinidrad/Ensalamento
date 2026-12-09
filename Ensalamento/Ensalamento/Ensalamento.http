@@ -1,0 +1,6 @@
+@Ensalamento_HostAddress = http://localhost:5142
+
+GET {{Ensalamento_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
